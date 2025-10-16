@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "name": "hora-da-virada",
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ],
+  "alias": [
+    "www.horadavirada.com.br"
+  ]
+}
